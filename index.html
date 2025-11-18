@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trees park</title>
+
+    <link rel="icon" type="image/png" href="./media/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="./media/favicon.svg" />
+    <link rel="shortcut icon" href="./media/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./media/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Park " />
+    <link rel="manifest" href="./media/site.webmanifest" />
+
+    <meta name="language" content="English" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <meta
+      name="description"
+      content="This is a project threejs!"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+<body>
+ <div id="experience">
+    <canvas id="experience-canvas"></canvas>
+ </div>
+
+  <!-- Loading Screen -->
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loading-text">Loading...</div>
+  </div>
+
+ <div class="modal hidden">
+  <div class="modal-wrapper">
+    <div class="modal-header">
+      <h1 class="modal-title">Project 1</h1>
+      <button class="modal-exit-button">exit</button>
+    </div>
+    <div class="modal-content">
+      <div class="modal-content-wrapper">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="modal-project-visit-button hidden">View more</a>
+        <div class="modal-project-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga tenetur voluptas nisi? Fugit expedita consequuntur, officiis ratione doloremque repellat quaerat labore impedit dolores similique alias deserunt laboriosam, ullam provident iusto.
+        Pariatur nemo, ullam at vitae totam culpa veniam, natus dicta facere ducimus ex distinctio tenetur rerum. Voluptatibus, molestias deleniti magnam impedit ab numquam laudantium soluta est, doloribus pariatur praesentium sapiente!
+        Maxime expedita reprehenderit dolor nihil soluta ut quasi similique, minus impedit harum dolorum nobis asperiores tempore alias dignissimos unde error non voluptates quisquam rerum quaerat natus, molestiae architecto officiis. Facilis.
+        Cumque omnis praesentium iste cupiditate perferendis, nulla nisi quam voluptates dolor facilis soluta nobis? Necessitatibus sunt voluptatibus, est, rem sequi et magnam laborum eos eveniet commodi, ad iure autem accusamus.</div>
+      </div>
+    </div>
+  </div>
+ </div>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@v0.149.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@v0.149.0/examples/jsm/"
+  }
+}
+</script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
